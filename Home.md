@@ -59,7 +59,7 @@ In the following sections, we will provide detailed instructions and guidance on
 ## KnowledgeGraph Query
 The KnowledgeGraph Query phase empowers you to extract valuable information from your digital twin using TwinMaker's querying capabilities. By defining the KnowledgeGraph schema and constructing queries, you can retrieve specific data and gain insights into the relationships and properties of your assets within the digital twin.
 
-  * [How does the process visualization connect to Knowledge Graph data?](h./How-does-the-process-visualization-connect-to-Knowledge-Graph-data%3F)
+  * [How does the process visualization connect to Knowledge Graph data?](./How-does-the-process-visualization-connect-to-Knowledge-Graph-data%3F)
 
 
 ## Visualization and User Interface 
