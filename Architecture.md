@@ -25,5 +25,5 @@ Among these 3 elements there are 5 main interaction flows:
 See the following sub-pages for additional details
 
 * [How does the dashboard visualization connect to Entity telemetry data?](./How-does-the-dashboard-visualization-connect-to-Entity-telemetry-data%3F)
-* [How does the process visualization connect to Knowledge Graph data?](h./How-does-the-process-visualization-connect-to-Knowledge-Graph-data%3F)
+* [How does the process visualization connect to Knowledge Graph data?](./How-does-the-process-visualization-connect-to-Knowledge-Graph-data%3F)
 * [How does the 3D visualization connect to my scene and telemetry data?](./How-does-the-3D-visualization-connect-to-my-scene-and-telemetry-data%3F)
