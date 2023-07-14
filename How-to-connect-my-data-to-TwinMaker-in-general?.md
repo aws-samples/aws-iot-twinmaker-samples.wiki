@@ -22,7 +22,7 @@ By leveraging these developer tools and interfaces, you can effectively manage m
 
 "My company intends to integrate our machine's sensor data into TwinMaker models. The sensor data is currently stored in our own system. Additionally, we would like to connect the time series data from our other equipment, which is stored in Amazon, to the relevant TwinMaker models."
 
-Let's assume that you have already created the Equipment entity named "Equipment1" and its child machine element entity named "Element1." If you haven't created these entities yet, please refer to the guide [How to create my factory and equipment in TwinMaker?](https://github.com/johnnyw-aws/aws-iot-twinmaker-samples/wiki/How-to-create-my-factory-and-equipment-in-TwinMaker%3F) for instructions on creating them.
+Let's assume that you have already created the Equipment entity named "Equipment1" and its child machine element entity named "Element1." If you haven't created these entities yet, please refer to the guide [How to create my factory and equipment in TwinMaker?](./How-to-create-my-own-factory-and-equipment-in-AWS-IoT-TwinMaker%3F) for instructions on creating them.
 
 To visualize your data in the 3D scene or in your dashboard, you will need to create Components under your entity. Components provide context and data for entities within a scene. They can include static data, such as a list of documents or the coordinates of a geographic location. Additionally, they can incorporate functions that connect to other systems, including systems that contain time series data like AWS IoT SiteWise and other time-series cloud historians.
 
