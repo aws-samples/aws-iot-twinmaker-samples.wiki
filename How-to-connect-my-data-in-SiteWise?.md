@@ -7,7 +7,7 @@ To work with AWS IoT TwinMaker in this tutorial, you will need:
 
 1. An AWS Account and the necessary permissions to use IoT TwinMaker. If you already have an AWS IoT TwinMaker set up, you can proceed to the next section. Otherwise, follow the [instructions](https://docs.aws.amazon.com/iot-twinmaker/latest/guide/set-up-aws-account.html) to set up an account and configure authentication. The instructions will guide you through the necessary steps to ensure successful completion.
 1. An AWS IoT TwinMaker workspace. If you already have an AWS IoT TwinMaker workspace set up, you can proceed to the next section. Otherwise, follow the [instructions](./How-to-create-my-workspace-in-AWS-IoT-TwinMaker%3F) to create one.
-1. A TwinMaker Entity. If you already have an AWS IoT TwinMaker Entity set up, you can proceed to the next section. Otherwise, follow the [instructions](./How-to-create-my-factory-and-equipment-in-TwinMaker%3F) to create one.
+1. An AWS Iot TwinMaker Entity. If you already have an AWS IoT TwinMaker Entity set up, you can proceed to the next section. Otherwise, follow the [instructions](./How-to-create-my-own-factory-and-equipment-in-AWS-IoT-TwinMaker%3F) to create one.
 1. An AWS SiteWise Asset. If you already have an AWS IoT TwinMaker Entity created, you can proceed to the next section. Otherwise, you can go to your SiteWise console home page, and click the "Create demo" button on the page. It will generate demo SiteWise asset model and asset for you.
 
 ## Developer tools
@@ -23,7 +23,7 @@ By leveraging these developer tools and interfaces, you can effectively manage m
 
 "My company utilizes AWS SiteWise to store our time series data, and we aim to integrate this data with TwinMaker for convenient visualization within our 3D scene."
 
-Assuming you have already created the Equipment entity named "Equipment1" and its child machine element entity named "Element1," please refer to the guide [How to create my factory and equipment in TwinMaker?](https://github.com/johnnyw-aws/aws-iot-twinmaker-samples/wiki/How-to-create-my-factory-and-equipment-in-TwinMaker%3F) if you haven't created them yet.
+Assuming you have already created the Equipment entity named "Equipment1" and its child machine element entity named "Element1," please refer to the guide [How to create my factory and equipment in TwinMaker?](./How-to-create-my-own-factory-and-equipment-in-AWS-IoT-TwinMaker%3F) if you haven't created them yet.
 
 TwinMaker offers a first-party component designed to seamlessly combine your SiteWise data with TwinMaker, simplifying the integration process.
 
@@ -33,7 +33,7 @@ In this section, we will create an Entity Component in the AWS Console to store 
 
 Step 1: Log into your AWS account Console and select the workspace that you own.
 
-Step 2: Choose one of your Entities. For this example, let's use the "Element1" Entity that we created in the guide [How to create my factory and equipment in TwinMaker?](https://github.com/johnnyw-aws/aws-iot-twinmaker-samples/wiki/How-to-create-my-factory-and-equipment-in-TwinMaker%3F). Once you have selected the entity, click on the "Add component" button.
+Step 2: Choose one of your Entities. For this example, let's use the "Element1" Entity that we created in the guide [How to create my factory and equipment in TwinMaker?](./How-to-create-my-own-factory-and-equipment-in-AWS-IoT-TwinMaker%3F). Once you have selected the entity, click on the "Add component" button.
 ![Create_Components_SiteWise1](https://github.com/johnnyw-aws/aws-iot-twinmaker-samples/assets/48976000/c52137eb-76ad-4709-a8a6-57e267c6ad40)
 
 
