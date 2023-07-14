@@ -85,7 +85,7 @@ For more examples, see [AWS IoT TwinMakercookie factory example time-series conn
 
 # Specific topic: How to change the demo to connect to my data? How to test my connection?
 
-Building on what was covered in the [Synthetic Data Lambda section](../Architecture#synthetic-data-lambda-example):
+Building on what was covered in the [Synthetic Data Lambda section](./How-does-the-dashboard-visualization-connect-to-Entity-telemetry-data%3F#synthetic-data-lambda-example):
 
 To change the data returned by AWS IoT TwinMaker the areas we'll potentially change are:
 
