@@ -36,7 +36,7 @@ In this section, we will create an Entity Component to store static data using t
 
 Step 1: Log into your AWS account Console and select the workspace that you own.
 
-Step 2: Choose one of your Entities. For this example, we will use the "Equipment1" Entity that we created in the guide [How to create my factory and equipment in TwinMaker?](https://github.com/johnnyw-aws/aws-iot-twinmaker-samples/wiki/How-to-create-my-factory-and-equipment-in-TwinMaker%3F) Once you have selected the entity, click on the "Add component" button.
+Step 2: Choose one of your Entities. For this example, we will use the "Equipment1" Entity that we created in the guide [How to create my factory and equipment in TwinMaker?](./How-to-create-my-own-factory-and-equipment-in-AWS-IoT-TwinMaker%3F) Once you have selected the entity, click on the "Add component" button.
 
 ![Create_Components_Step1](https://github.com/johnnyw-aws/aws-iot-twinmaker-samples/assets/48976000/b00b7289-b686-4710-bde5-095854dfd6af)
 
