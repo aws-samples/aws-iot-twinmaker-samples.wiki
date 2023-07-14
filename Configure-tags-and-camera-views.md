@@ -4,9 +4,9 @@ This topic describes how tag equipment in your AWS IoT TwinMaker scene, and how 
 
 Before you are able to tag or add cameras make sure you have the following prerequisites:
 
-1. An AWS Account and the necessary permissions to use AWS IoT TwinMaker. If you already have AWS IoT TwinMaker set up, you can proceed to the next section. Otherwise, follow the [instructions](../Create-your-AWS-account) to set up an account and configure authentication.
+1. An AWS Account and the necessary permissions to use AWS IoT TwinMaker. If you already have AWS IoT TwinMaker set up, you can proceed to the next section. Otherwise, follow the [instructions](https://docs.aws.amazon.com/iot-twinmaker/latest/guide/set-up-aws-account.html) to set up an account and configure authentication.
 
-2. You have created an AWS IoT TwinMaker workspace. For more information on workspace creation read the [workspace creation](../How-to-create-my-workspace-in-TwinMaker%3F) topic.
+2. You have created an AWS IoT TwinMaker workspace. For more information on workspace creation, read the [workspace creation](./How-to-create-my-workspace-in-AWS-IoT-TwinMaker%3F) topic.
 
 3. You have created a scene within your workspace. For more information on scene creation, read [Creating and editing AWS IoT TwinMaker scenes](https://docs.aws.amazon.com/iot-twinmaker/latest/guide/scenes.html) documentation.
 
