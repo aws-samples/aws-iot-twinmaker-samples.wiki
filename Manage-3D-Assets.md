@@ -28,7 +28,7 @@ The following steps show you how to upload assets to the [AWS IoT TwinMaker cons
 
 2. Open the [AWS IoT TwinMaker console](https://us-east-1.console.aws.amazon.com/iottwinmaker/home?region=us-east-1#/). 
 
-3. Navigate to your workspace, or create a new one. For more information on creating a workspace, read the [workspace creation](../How-to-create-my-workspace-in-TwinMaker%3F) topic. 
+3. Navigate to your workspace, or create a new one. For more information on creating a workspace, read the [workspace creation](./How-to-create-my-workspace-in-AWS-IoT-TwinMaker%3F) topic. 
 
 4. Using the left navigation menu in the console, find the **Resource library** option and select it. 
 
