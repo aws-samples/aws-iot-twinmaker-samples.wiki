@@ -3,9 +3,9 @@ This topic describes how you add 3D assets and manage in your AWS IoT TwinMaker 
 ## Prerequisites
 Before you are able to upload any supported file type into TwinMaker make sure you have the following prerequisites:
 
-1. An AWS Account and the necessary permissions to use AWS IoT TwinMaker. If you already have AWS IoT TwinMaker set up, you can proceed to the next section. Otherwise, follow the [instructions](../Create-your-AWS-account) to set up an account and configure authentication.
+1. An AWS Account and the necessary permissions to use AWS IoT TwinMaker. If you already have AWS IoT TwinMaker set up, you can proceed to the next section. Otherwise, follow the [instructions](https://docs.aws.amazon.com/iot-twinmaker/latest/guide/set-up-aws-account.html) to set up an account and configure authentication.
 
-2. You have created an AWS IoT TwinMaker workspace. For more information on workspace creation, read the [workspace creation](../How-to-create-my-workspace-in-TwinMaker%3F) topic.
+2. You have created an AWS IoT TwinMaker workspace. For more information on workspace creation, read the [workspace creation](./How-to-create-my-workspace-in-AWS-IoT-TwinMaker%3F) topic.
 
 ## Goals
 "I want to upload my environment or a model of my equipment into AWS IoT T TwinMaker."
