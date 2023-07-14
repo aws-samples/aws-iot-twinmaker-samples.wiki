@@ -21,7 +21,7 @@ To work with TwinMaker in this tutorial, you will need:
 
 1. A React starter project. To ensure your project is properly configured for this tutorial, complete the [Create a basic web application with React, Typescript, and webpack](./create-a-basic-web-application-with-React,-Typescript,-and-webpack) tutorial to create a basic React project with the required dependencies and configuration.
 
-1. Experience building a React application with IoT AppKit. If you would like learn how to build applications with React and IoT AppKit, complete the [How to use IoT Application Kit in a React web application](./how-to-use-iot-application-kit-in-a-react-web-application) tutorial.
+1. Experience building a React application with IoT AppKit. If you would like learn how to build applications with React and IoT AppKit, complete the [How to use IoT Application Kit in a React web application](./How-do-I-use-IoT-Application-Kit-in-a-React-web-application) tutorial.
 
 # Goal
 
